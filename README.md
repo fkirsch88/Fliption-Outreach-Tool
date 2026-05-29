@@ -56,6 +56,4 @@ NYU Tandon School of Engineering
 | Anthropic Claude API | AI-powered email personalization |
 | Gmail SMTP | Automated email delivery |
 
-git add README.md
-git commit -m "Add README"
-git push
+
