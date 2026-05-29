@@ -55,3 +55,7 @@ NYU Tandon School of Engineering
 | Hunter.io API | Contact and email discovery |
 | Anthropic Claude API | AI-powered email personalization |
 | Gmail SMTP | Automated email delivery |
+
+git add README.md
+git commit -m "Add README"
+git push
